@@ -35,7 +35,7 @@ function falta(metodo) {
   avisar(`Falta el método ${metodo} en tu clase (mira su ficha en el PDF).`, "error");
 }
 
-// ── Guardar y recuperar (Parte 5) ────────────────────────────
+// ── Guardar y recuperar (Parte 4) ────────────────────────────
 function guardar() {
   localStorage.setItem(CLAVE, JSON.stringify(bono));
 }
@@ -44,7 +44,7 @@ function recuperar() {
   const guardado = localStorage.getItem(CLAVE);
   if (!guardado || !hayBono()) return null;
   if (typeof Bono.fromJSON !== "function") {
-    avisar("Hay un bono guardado, pero todavía no existe Bono.fromJSON() (Parte 5). Empiezas con uno nuevo.", "info");
+    avisar("Hay un bono guardado, pero todavía no existe Bono.fromJSON() (Parte 4). Empiezas con uno nuevo.", "info");
     return null;
   }
   try {
@@ -66,7 +66,7 @@ function pintar() {
 function pantallaEspera() {
   return crear("div", { clase: "vacio" }, [
     crear("b", { texto: "Aquí aparecerá tu bono" }),
-    crear("p", { texto: "Cuando exista la clase Bono (Parte 3), esta pantalla cobrará vida." }),
+    crear("p", { texto: "Cuando exista la clase Bono (Parte 2), esta pantalla cobrará vida." }),
     crear("p", { texto: "Mientras tanto: trabaja en js/literal.js, mira el panel de pruebas y usa la consola (F12)." }),
   ]);
 }
@@ -95,7 +95,7 @@ function pantallaCrear() {
     evento.preventDefault();
     try {
       if (tipo.value === "Joven") {
-        if (!hayJoven()) throw new Error("Todavía no existe la clase BonoJoven (Parte 4).");
+        if (!hayJoven()) throw new Error("Todavía no existe la clase BonoJoven (Parte 3).");
         bono = new BonoJoven(titular.value, pin.value, Number(edad.value));
       } else {
         bono = new Bono(titular.value, pin.value);

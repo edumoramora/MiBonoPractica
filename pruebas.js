@@ -28,7 +28,7 @@
   // ── Las pruebas, parte a parte ─────────────────────────────
   const PARTES = [
     {
-      titulo: "Parte 2 · Objeto literal",
+      titulo: "Parte 1 · Objeto literal",
       existe: () => typeof miBono === "object" && miBono !== null,
       falta: "Todavía no existe miBono en js/literal.js",
       // Cada prueba deja miBono como estaba, para que un fallo no arrastre a los demás
@@ -69,7 +69,7 @@
       ],
     },
     {
-      titulo: "Parte 3 · La clase Bono",
+      titulo: "Parte 2 · La clase Bono",
       existe: () => typeof Bono === "function",
       falta: "Todavía no existe la clase Bono en js/bono.js",
       pruebas: [
@@ -178,7 +178,7 @@
       ],
     },
     {
-      titulo: "Parte 4 · BonoJoven (herencia)",
+      titulo: "Parte 3 · BonoJoven (herencia)",
       existe: () => typeof BonoJoven === "function",
       falta: "Todavía no existe la clase BonoJoven en js/bono-joven.js",
       pruebas: [
@@ -210,7 +210,7 @@
       ],
     },
     {
-      titulo: "Parte 5 · Guardar y recuperar",
+      titulo: "Parte 4 · Guardar y recuperar",
       existe: () => typeof Bono === "function" && Object.hasOwn(Bono.prototype, "toJSON"),
       falta: "Todavía no existe toJSON() en la clase Bono",
       pruebas: [
@@ -239,7 +239,7 @@
           igual(otra.validar(), true, "validar() en el bono recuperado");
         }],
         ["Un BonoJoven vuelve como BonoJoven (con su edad y su precio)", () => {
-          if (typeof BonoJoven !== "function") throw new Pendiente("Se comprueba cuando acabes la Parte 4");
+          if (typeof BonoJoven !== "function") throw new Pendiente("Se comprueba cuando acabes la Parte 3");
           comprobar(typeof Bono.fromJSON === "function", "No existe el método estático Bono.fromJSON()");
           const j = nuevoJoven();
           j.recargar(5);
