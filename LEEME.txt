@@ -1,0 +1,17 @@
+MiBono · material de partida (DWEC · 2.º DAW)
+=============================================
+
+1. Abre la carpeta MiBono en VS Code.
+2. Clic derecho en index.html > "Open with Live Server".
+3. Abre la consola (F12): no debe haber errores.
+4. Sigue el PDF de la práctica, parte a parte.
+
+Tus archivos (aquí trabajas):
+  js/literal.js     Parte 2 · el objeto miBono
+  js/bono.js        Partes 3 y 5 · la clase Bono
+  js/bono-joven.js  Parte 4 · la clase BonoJoven
+
+Ya hechos (no los toques):
+  index.html, css/estilos.css, js/app.js, js/pruebas.js
+
+El panel de pruebas de la derecha se actualiza al guardar y recargar (F5).

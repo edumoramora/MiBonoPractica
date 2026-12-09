@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MiBono · Interurbanos del Henares</title>
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <!-- TUS archivos: aquí es donde trabajas (Partes 2 a 5) -->
+  <script src="js/literal.js" defer></script>
+  <script src="js/bono.js" defer></script>
+  <script src="js/bono-joven.js" defer></script>
+
+  <!-- YA HECHOS: la interfaz y el panel de pruebas. No los toques. -->
+  <script src="js/app.js" defer></script>
+  <script src="js/pruebas.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="marca">
+      <span class="logo" aria-hidden="true">MB</span>
+      <div>
+        <h1>MiBono</h1>
+        <p>Interurbanos del Henares · tarjeta de transporte</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="rejilla">
+    <section class="app" aria-labelledby="titulo-app">
+      <h2 id="titulo-app" class="oculto">Tu bono</h2>
+      <div id="aviso" class="aviso" role="status" hidden></div>
+      <div id="app"></div>
+    </section>
+
+    <aside class="pruebas" id="pruebas" aria-label="Panel de pruebas"></aside>
+  </main>
+</body>
+</html>
